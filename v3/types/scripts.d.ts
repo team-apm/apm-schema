@@ -8,6 +8,8 @@
 export interface Scripts {
   /**
    * List of script distribution sites
+   *
+   * Items: Script distribution site
    */
   webpage: {
     /**
