@@ -1437,10 +1437,10 @@ prettier-plugin-packagejson@^3.1.0:
   dependencies:
     sort-package-json "^4.0.0"
 
-prettier@^3.10.2, prettier@^3.9.6:
-  version "3.10.2"
-  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
-  integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
+prettier@^3.10.3, prettier@^3.9.6:
+  version "3.10.3"
+  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.3.tgz#8f1122175905f7538bb46dd98520d4c256a97431"
+  integrity sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==
 
 protocols@^2.0.0, protocols@^2.0.1:
   version "2.0.2"
@@ -1502,10 +1502,10 @@ readdirp@^5.0.0:
   resolved "https://registry.yarnpkg.com/readdirp/-/readdirp-5.1.1.tgz#520bca06f9d1ae1b96cc0800dbe84b983d19422c"
   integrity sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==
 
-release-it@^21.2.0:
-  version "21.2.0"
-  resolved "https://registry.yarnpkg.com/release-it/-/release-it-21.2.0.tgz#d86433b0b3d5e873ae91deb8d34ae3065cb0b70b"
-  integrity sha512-3VQ4bfHm89eG1dFtlfITE065w2VXysJ7dtMaYvrghV91nG+blpDHWSLx+lcAbY0eQ1pVwy9hRtbShNWhbTv4ow==
+release-it@^21.3.0:
+  version "21.3.0"
+  resolved "https://registry.yarnpkg.com/release-it/-/release-it-21.3.0.tgz#f7ada78e5e925f29bbaeb1a5644776593664f479"
+  integrity sha512-VxZgLND3X79Hdwpf7IOayKJJO7QYEAcxdFoi3cLeG5x3gLSf6V/wh8XGmg3TQp0eBsBI94uwNmp46svSHFl52g==
   dependencies:
     "@inquirer/prompts" "8.8.2"
     "@octokit/rest" "22.0.1"
