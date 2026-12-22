@@ -14,7 +14,8 @@
     "lint:eslint": "eslint --fix-dry-run .",
     "lint:prettier": "prettier --check .",
     "prepare": "husky",
-    "release": "release-it"
+    "release": "release-it",
+    "test": "node --test"
   },
   "lint-staged": {
     "*.js": [
