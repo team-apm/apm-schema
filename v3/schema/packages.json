@@ -89,6 +89,7 @@
           },
           "installer": {
             "type": "string",
+            "pattern": "^(?!\\.{1,2}$)[^/\\\\\\x00-\\x1f\\x7f]+$",
             "description": "The name of the installer file"
           },
           "installArg": {
@@ -111,6 +112,7 @@
               "properties": {
                 "filename": {
                   "type": "string",
+                  "pattern": "^(?![/\\\\]|[A-Za-z]:|([\\s\\S]*[/\\\\])?\\.\\.([/\\\\]|$))[^\\x00-\\x1f\\x7f]+$",
                   "description": "The name of the file used in the package. Unless otherwise indicated in the readme or on the distribution page, if a file has a file extension of '.auf', '.aui', '.auo', '.auc', or '.aul' place all files/folders in the same parent folder as that file into the `plugins/` folder. Unless otherwise indicated in the readme or on the distribution page, if a file has a file extension of '.anm', '.obj', '.cam', '.tra', or '.scn', place all files/folders in the same parent folder as that file into the `script/{developer name in alphanumeric character}/` folder.",
                   "examples": [
                     "example.auf",
@@ -132,6 +134,7 @@
                 },
                 "archivePath": {
                   "type": "string",
+                  "pattern": "^(?![/\\\\]|[A-Za-z]:|([\\s\\S]*[/\\\\])?\\.\\.([/\\\\]|$))[^\\x00-\\x1f\\x7f]+$",
                   "description": "The relative path of the file in the archive, excluding filename (Default: null)"
                 },
                 "isObsolete": {
